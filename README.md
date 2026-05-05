@@ -57,15 +57,6 @@ Detailed documentation is available in the `references/` directory:
 | [Status Handling](./references/status-handling.md) | Categorization for `BLOCKED` and `NEEDS_CONTEXT`. |
 | [Two-Stage Review](./references/two-stage-review.md) | Mandatory review protocol. |
 
-## Installation
-
-Add this skill to your Gemini CLI configuration:
-
-```bash
-# Example command to activate (adjust based on your local setup)
-gemini skill activate pocket
-```
-
 ## License
 
-Refer to the repository's root for license information.
+MIT
